@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark light" />
+<title>Gabriel Rômulo — Portfólio</title>
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <span class="brand-logo">GR</span><span>Gabriel Rômulo</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html"  >Início</a> <a href="sobre.html"  >Sobre mim</a> <a href="formacao.html"  >Formação</a> <a href="portfolio.html"  >Portfólio</a> <a href="contato.html" class="active" aria-current="page">Contato</a>
+    </nav>
+  </div>
+</header>
+
+
+  <section class="hero">
+    <div class="container">
+      <h1>Contato</h1>
+      <p class="mt-2">Preencha o formulário visual abaixo.(Apenas demostração)</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Formulário apenas visual, com campos solicitados -->
+    <form class="contact" action="#" method="post">
+      <!-- Label e input do nome -->
+      <div>
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required />
+      </div>
+
+      <!-- Label e input do e-mail -->
+      <div>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required />
+      </div>
+
+      <!-- Label e textarea da mensagem -->
+      <div>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..."></textarea>
+      </div>
+
+      <!-- Botão de envio meramente visual -->
+      <div>
+        <button class="button" type="submit" aria-disabled="true">Enviar (demo)</button>
+      </div>
+    </form>
+
+    <hr class="sep mt-6" />
+
+    <p class="mt-2">Se preferir, envie um e-mail direto: <strong>gabrielveras360@gmail.com</strong></p>
+  </main>
+
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Gabriel Rômulo — Portfólio pessoal.</div>
+    <div>
+     <a href="gabrielveras360@gmail.com">gabrielveras360@gmail.com</a> ·
+      <a href="portfolio.html">Ver portfólio</a>
+    </div>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>

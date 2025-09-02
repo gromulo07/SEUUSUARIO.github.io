@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark light" />
+<title>Gabriel Rômulo — Portfólio</title>
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <span class="brand-logo">GR</span><span>Gabriel Rômulo</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html"  >Início</a> <a href="sobre.html"  >Sobre mim</a> <a href="formacao.html" class="active" aria-current="page">Formação</a> <a href="portfolio.html"  >Portfólio</a> <a href="contato.html"  >Contato</a>
+    </nav>
+  </div>
+</header>
+
+
+  <section class="hero">
+    <div class="container">
+      <h1>Formação & Idiomas</h1>
+      <p class="mt-2">Resumo de estudos formais e trilhas de aprendizado que sustentam meu desenvolvimento.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid cards-3 mt-6">
+      <article class="card">
+        <h3>ADS (EAD)</h3>
+        <p class="mt-2">Análise e Desenvolvimento de Sistemas — foco em estruturas de dados, lógica, versionamento (Git) e desenvolvimento com C#.</p>
+      </article>
+
+      <article class="card">
+        <h3>Trilhas e cursos</h3>
+        <ul class="clean mt-2">
+          <li>• Unity + C#: prototipagem 2D, Input System e física 2D.</li>
+          <li>• Alura & Udemy: fundamentos web e Full Stack (apoio).</li>
+          <li>• Arte 2D/3D: Blender, desenho e conceitos de animação.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Idiomas</h3>
+        <ul class="clean mt-2">
+          <li>• Português — nativo</li>
+          <li>• Inglês — nível básico em evolução (foco: conversação diária)</li>
+          <li>• Francês — iniciando noções</li>
+        </ul>
+      </article>
+    </div>
+
+    <article class="card mt-4">
+      <h3>Competências técnicas</h3>
+      <ul class="clean mt-2">
+        <li>• Programação: C# para Unity; noções de HTML/CSS.</li>
+        <li>• Ferramentas: Git (VS2022), Figma (wireframes), Blender.</li>
+        <li>• Game Design: mecânicas com camadas de tempo, level design 2D.</li>
+      </ul>
+    </article>
+  </main>
+
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Gabriel Rômulo — Portfólio pessoal.</div>
+    <div>
+      <a href="gabrielveras360@gmail.com">gabrielveras360@gmail.com</a> ·
+      <a href="portfolio.html">Ver portfólio</a>
+    </div>
+  </div>
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>

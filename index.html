@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark light" />
+<title>Gabriel Rômulo — Portfólio</title>
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <span class="brand-logo">GR</span><span>Gabriel Rômulo</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active" aria-current="page">Início</a> <a href="sobre.html"  >Sobre mim</a> <a href="formacao.html"  >Formação</a> <a href="portfolio.html"  >Portfólio</a> <a href="contato.html"  >Contato</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Olá, eu sou o Gabriel Rômulo</h1>
+      <p class="mt-2">Designer industrial em transição para <strong>Desenvolvimento de Jogos</strong> e estudante de <strong>ADS (EAD)</strong>. Apaixonado por C#, Unity, arte 2D/3D e por criar experiências imersivas.</p>
+      <div class="mt-4">
+        <a class="button" href="portfolio.html">Explorar portfólio</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid cards-3 mt-6">
+      <article class="card">
+        <h3>Foco atual</h3>
+        <p class="mt-2">Game Dev com C# e Unity, protótipos rápidos em 2D, e evolução de portfólio com projetos autorais.</p>
+        <span class="badge mt-3">Projeto: Hermes Runner</span>
+      </article>
+
+      <article class="card">
+        <h3>Objetivo</h3>
+        <p class="mt-2">Trabalhar remotamente para o exterior e fundar meu próprio estúdio independente.</p>
+        <span class="badge mt-3">Indie Studio</span>
+      </article>
+
+      <article class="card">
+        <h3>O que você encontra aqui</h3>
+        <ul class="clean mt-2">
+          <li>• Sobre mim e hobbies</li>
+          <li>• Formação, cursos e idiomas</li>
+          <li>• Portfólio com projetos</li>
+          <li>• Formulário de contato</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Gabriel Rômulo — Portfólio pessoal.</div>
+    <div>
+      <a href="gabrielveras360@gmail.com">gabrielveras360@gmail.com</a> ·
+      <a href="portfolio.html">Ver portfólio</a>
+    </div>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>

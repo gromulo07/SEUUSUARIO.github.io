@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark light" />
+<title>Gabriel Rômulo — Portfólio</title>
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <span class="brand-logo">GR</span><span>Gabriel Rômulo</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html"  >Início</a> <a href="sobre.html"  >Sobre mim</a> <a href="formacao.html"  >Formação</a> <a href="portfolio.html" class="active" aria-current="page">Portfólio</a> <a href="contato.html"  >Contato</a>
+    </nav>
+  </div>
+</header>
+
+
+  <section class="hero">
+    <div class="container">
+      <h1>Portfólio</h1>
+      <p class="mt-2">Seleção de projetos e protótipos. Alguns links levam para repositórios e demonstrações externas.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid cards-3 mt-6">
+      <article class="card">
+        <h3>Hermes Runner</h3>
+        <p class="mt-2">Jogo 2D rápido inspirado na mitologia grega: desviar de obstáculos e chefes enquanto realiza entregas.</p>
+        <a class="button mt-3" href="#" aria-label="Abrir repositório do Hermes Runner">Ver repositório</a>
+      </article>
+
+      <article class="card">
+        <h3>Dual Timeline</h3>
+        <p class="mt-2">Protótipo com personagem que age simultaneamente no passado e no futuro em duas camadas na mesma tela.</p>
+        <a class="button mt-3" href="#" aria-label="Abrir repositório Dual Timeline">Ver repositório</a>
+      </article>
+
+      <article class="card">
+        <h3>Inca Claw</h3>
+        <p class="mt-2">Mecânica de garra inspirada na cultura inca para agarrar paredes e pontos específicos; inclui salto duplo com “Asas de Condor”.</p>
+        <a class="button mt-3" href="#" aria-label="Abrir repositório Inca Claw">Ver repositório</a>
+      </article>
+    </div>
+
+    <article class="card mt-4">
+      <h3>Outros trabalhos</h3>
+      <ul class="clean mt-2">
+        <li>• Arte 2D/3D e motion para marketing de jogos.</li>
+        <li>• Pequenos sites estáticos (HTML/CSS puro).</li>
+        <li>• Wireframes de interfaces no Figma.</li>
+      </ul>
+    </article>
+  </main>
+
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Gabriel Rômulo — Portfólio pessoal.</div>
+    <div>
+     <a href="gabrielveras360@gmail.com">gabrielveras360@gmail.com</a> ·
+      <a href="portfolio.html">Ver portfólio</a>
+    </div>
+  </div>
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>
